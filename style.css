@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    
+    background-image: url('bg2.jpeg'); 
+    
+    background-size: cover;           
+    background-position: center;     
+    background-attachment: fixed;    
+    
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.65); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(6px); 
+    
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid #ffffff; 
+    text-align: center;
+    max-width: 550px;
+    width: 90%;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    margin: 20px;
+}
+
+.box h3 {
+    color: #2880b9;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+p, label, legend, div {
+    color: #1a1a1a; 
+    font-weight: 500;
+}
+
+.pendaftaran, .back {
+    margin: 10px;
+    background-color: #2880b9;
+    border: none;
+    border-radius: 6px;
+    height: 45px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pendaftaran:hover, .back:hover {
+    background-color: #1a5a8a;
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pendaftaran a, .back a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 25px;
+    line-height: 45px;
+    display: block;
+}
+
+form {
+    text-align: left;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+fieldset {
+    border: 2px solid #2880b9;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.3); 
+}
+
+legend {
+    font-weight: bold;
+    color: #2880b9;
+    padding: 0 10px;
+    font-size: 1.1em;
+    background-color: rgb(255, 255, 255); 
+    border-radius: 5px;
+}
+
+.content-text {
+    text-align: justify;
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #2880b9;
+}
